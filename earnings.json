@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:52:35.566061-05:00",
+ "updated": "2026-12-04T12:03:44.355666-05:00",
  "days": {
   "2026-11-27": [],
   "2026-11-30": [
@@ -444,20 +444,6 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "SAIC",
-    "name": "Science Applications International Corporation",
-    "date": "2026-12-03",
-    "time": "2026-12-03T06:55:17-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 2.34,
-    "epsReported": 3.07,
-    "revExpected": 1817700000.0,
-    "revReported": 1932000000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
     "symbol": "TTAN",
     "name": "ServiceTitan, Inc.",
     "date": "2026-12-03",
@@ -472,16 +458,16 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "PATH",
-    "name": "UiPath, Inc.",
+    "symbol": "SAIC",
+    "name": "Science Applications International Corporation",
     "date": "2026-12-03",
-    "time": "2026-12-03T16:10:00-05:00",
-    "session": "amc",
+    "time": "2026-12-03T06:55:17-05:00",
+    "session": "bmo",
     "period": "",
-    "epsExpected": 0.19,
-    "epsReported": 0.21,
-    "revExpected": 443019490.0,
-    "revReported": 461450000.0,
+    "epsExpected": 2.34,
+    "epsReported": 3.07,
+    "revExpected": 1817700000.0,
+    "revReported": 1932000000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -498,6 +484,20 @@
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
+   },
+   {
+    "symbol": "PATH",
+    "name": "UiPath, Inc.",
+    "date": "2026-12-03",
+    "time": "2026-12-03T16:10:00-05:00",
+    "session": "amc",
+    "period": "",
+    "epsExpected": 0.19,
+    "epsReported": 0.21,
+    "revExpected": 443019490.0,
+    "revReported": 461450000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
    }
   ],
   "2026-12-04": [],
@@ -592,7 +592,7 @@
     "symbol": "GME",
     "name": "GameStop Corp.",
     "date": "2026-12-08",
-    "time": "2026-12-08T08:30:00-05:00",
+    "time": "2026-12-08T05:00:00-05:00",
     "session": "bmo",
     "period": "Q3 2026",
     "epsExpected": 0.2,
@@ -707,7 +707,7 @@
     "time": "2026-12-08T08:30:00-05:00",
     "session": "bmo",
     "period": "Q1 2027",
-    "epsExpected": 0.14,
+    "epsExpected": 0.11,
     "epsReported": null,
     "revExpected": 2272235350.0,
     "revReported": null,
@@ -989,6 +989,20 @@
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
+   },
+   {
+    "symbol": "WS",
+    "name": "Worthington Steel, Inc.",
+    "date": "2026-12-16",
+    "time": "2026-12-16T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q2 2027",
+    "epsExpected": 0.84,
+    "epsReported": null,
+    "revExpected": 2821300000.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
    }
   ],
   "2026-12-17": [
@@ -1144,20 +1158,6 @@
     "epsExpected": 2.25,
     "epsReported": null,
     "revExpected": 3273306910.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
-   {
-    "symbol": "CAG",
-    "name": "Conagra Brands, Inc.",
-    "date": "2026-12-18",
-    "time": "2026-12-18T08:30:00-05:00",
-    "session": "bmo",
-    "period": "Q2 2027",
-    "epsExpected": 0.34,
-    "epsReported": null,
-    "revExpected": 2922833920.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -1881,6 +1881,13 @@
  },
  "saved": [
   {
+   "symbol": "CAG",
+   "date": "2026-12-18",
+   "revExpected": 2922833920.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.34
+  },
+  {
    "symbol": "BF-A",
    "date": "2026-12-03",
    "revExpected": 1042173880.0,
@@ -1907,13 +1914,6 @@
    "revExpected": 8807713350.0,
    "revExpSrc": "yahoo",
    "epsExpected": 1.44
-  },
-  {
-   "symbol": "WS",
-   "date": "2026-12-16",
-   "revExpected": 2821300000.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.84
   },
   {
    "symbol": "EPAC",
