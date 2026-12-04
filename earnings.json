@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:32:54.709579-05:00",
+ "updated": "2026-12-04T01:52:35.566061-05:00",
  "days": {
   "2026-11-27": [],
   "2026-11-30": [
@@ -132,20 +132,6 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "NCNO",
-    "name": "nCino, Inc.",
-    "date": "2026-12-01",
-    "time": "2026-12-01T16:07:22-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.33,
-    "epsReported": 0.27,
-    "revExpected": 162604360.0,
-    "revReported": 163550000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
     "symbol": "VSTS",
     "name": "Vestis Corporation",
     "date": "2026-12-01",
@@ -170,6 +156,20 @@
     "epsReported": 0.09,
     "revExpected": 218117600.0,
     "revReported": 219260000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
+   },
+   {
+    "symbol": "NCNO",
+    "name": "nCino, Inc.",
+    "date": "2026-12-01",
+    "time": "2026-12-01T16:07:22-05:00",
+    "session": "amc",
+    "period": "",
+    "epsExpected": 0.33,
+    "epsReported": 0.27,
+    "revExpected": 162604360.0,
+    "revReported": 163550000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    }
@@ -293,25 +293,25 @@
     "symbol": "VEEV",
     "name": "Veeva Systems Inc.",
     "date": "2026-12-03",
-    "time": "2026-12-03T16:00:00-05:00",
+    "time": "2026-12-03T16:05:19-05:00",
     "session": "amc",
-    "period": "Q3 2027",
+    "period": "",
     "epsExpected": 2.34,
-    "epsReported": null,
+    "epsReported": 2.4,
     "revExpected": 935180950.0,
-    "revReported": null,
+    "revReported": 953440000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "KR",
     "name": "The Kroger Co.",
     "date": "2026-12-03",
-    "time": "2026-12-03T08:30:00-05:00",
+    "time": "2026-12-03T07:04:21-05:00",
     "session": "bmo",
-    "period": "Q3 2026",
-    "epsExpected": 1.03,
-    "epsReported": null,
+    "period": "",
+    "epsExpected": 1.16,
+    "epsReported": 1.23,
     "revExpected": 34580717230.0,
     "revReported": null,
     "revExpSrc": "yahoo",
@@ -321,11 +321,11 @@
     "symbol": "DG",
     "name": "Dollar General Corporation",
     "date": "2026-12-03",
-    "time": "2026-12-03T08:30:00-05:00",
+    "time": "2026-12-03T06:54:49-05:00",
     "session": "bmo",
-    "period": "Q3 2026",
-    "epsExpected": 0.93,
-    "epsReported": null,
+    "period": "",
+    "epsExpected": 1.41,
+    "epsReported": 1.49,
     "revExpected": 11139379680.0,
     "revReported": null,
     "revExpSrc": "yahoo",
@@ -335,68 +335,82 @@
     "symbol": "ULTA",
     "name": "Ulta Beauty, Inc.",
     "date": "2026-12-03",
-    "time": "2026-12-03T16:00:00-05:00",
+    "time": "2026-12-03T16:05:00-05:00",
     "session": "amc",
-    "period": "Q3 2026",
-    "epsExpected": 4.6,
-    "epsReported": null,
+    "period": "",
+    "epsExpected": 5.67,
+    "epsReported": 5.9,
     "revExpected": 2992806680.0,
-    "revReported": null,
+    "revReported": 3081490000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "IOT",
     "name": "Samsara Inc.",
     "date": "2026-12-03",
-    "time": "2026-12-03T16:00:00-05:00",
+    "time": "2026-12-03T16:10:00-05:00",
     "session": "amc",
-    "period": "Q3 2027",
+    "period": "",
     "epsExpected": 0.19,
-    "epsReported": null,
+    "epsReported": 0.24,
     "revExpected": 515205290.0,
-    "revReported": null,
+    "revReported": 541160000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "DOCU",
     "name": "DocuSign, Inc.",
     "date": "2026-12-03",
-    "time": "2026-12-03T16:00:00-05:00",
+    "time": "2026-12-03T16:05:00-05:00",
     "session": "amc",
-    "period": "Q3 2027",
+    "period": "",
     "epsExpected": 1.18,
-    "epsReported": null,
+    "epsReported": 1.25,
     "revExpected": 888814890.0,
-    "revReported": null,
+    "revReported": 896910000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
-    "symbol": "BF-A",
+    "symbol": "BF-B",
     "name": "Brown-Forman Corporation",
     "date": "2026-12-03",
-    "time": "2026-12-03T08:30:00-05:00",
+    "time": "2026-12-03T08:02:34-05:00",
     "session": "bmo",
-    "period": "Q2 2027",
-    "epsExpected": null,
-    "epsReported": null,
-    "revExpected": 1042173880.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "period": "",
+    "epsExpected": 0.46,
+    "epsReported": 0.48,
+    "revExpected": null,
+    "revReported": 1015000000.0,
+    "revExpSrc": null,
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "GWRE",
     "name": "Guidewire Software, Inc.",
     "date": "2026-12-03",
-    "time": "2026-12-03T16:00:00-05:00",
+    "time": "2026-12-03T16:05:00-05:00",
     "session": "amc",
-    "period": "Q1 2027",
+    "period": "",
     "epsExpected": 0.72,
-    "epsReported": null,
+    "epsReported": 0.9,
     "revExpected": 376242050.0,
+    "revReported": 381370000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
+   },
+   {
+    "symbol": "COO",
+    "name": "The Cooper Companies, Inc.",
+    "date": "2026-12-03",
+    "time": "2026-12-03T16:25:48-05:00",
+    "session": "amc",
+    "period": "",
+    "epsExpected": 1.07,
+    "epsReported": 1.08,
+    "revExpected": 1067935900.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -405,96 +419,82 @@
     "symbol": "HRL",
     "name": "Hormel Foods Corporation",
     "date": "2026-12-03",
-    "time": "2026-12-03T08:30:00-05:00",
+    "time": "2026-12-03T06:01:06-05:00",
     "session": "bmo",
-    "period": "Q4 2026",
+    "period": "",
     "epsExpected": 0.37,
-    "epsReported": null,
+    "epsReported": 0.34,
     "revExpected": 3141094950.0,
-    "revReported": null,
+    "revReported": 3101940000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
-   {
-    "symbol": "COO",
-    "name": "The Cooper Companies, Inc.",
-    "date": "2026-12-03",
-    "time": "2026-12-03T16:00:00-05:00",
-    "session": "amc",
-    "period": "Q4 2026",
-    "epsExpected": 1.07,
-    "epsReported": null,
-    "revExpected": 1067935900.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "S",
     "name": "SentinelOne, Inc.",
     "date": "2026-12-03",
-    "time": "2026-12-03T16:00:00-05:00",
+    "time": "2026-12-03T16:12:01-05:00",
     "session": "amc",
-    "period": "Q3 2027",
+    "period": "",
     "epsExpected": 0.09,
-    "epsReported": null,
+    "epsReported": 0.11,
     "revExpected": 310192610.0,
-    "revReported": null,
+    "revReported": 314680000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
-   {
-    "symbol": "VSXY",
-    "name": "Victoria's Secret & Co.",
-    "date": "2026-12-03",
-    "time": "2026-12-03T08:30:00-05:00",
-    "session": "bmo",
-    "period": "Q3 2026",
-    "epsExpected": -0.59,
-    "epsReported": null,
-    "revExpected": 1606189350.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
-   {
-    "symbol": "TTAN",
-    "name": "ServiceTitan, Inc.",
-    "date": "2026-12-03",
-    "time": "2026-12-03T16:00:00-05:00",
-    "session": "amc",
-    "period": "Q3 2027",
-    "epsExpected": 0.26,
-    "epsReported": null,
-    "revExpected": 286548370.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "SAIC",
     "name": "Science Applications International Corporation",
     "date": "2026-12-03",
-    "time": "2026-12-03T08:30:00-05:00",
+    "time": "2026-12-03T06:55:17-05:00",
     "session": "bmo",
-    "period": "Q3 2027",
+    "period": "",
     "epsExpected": 2.34,
-    "epsReported": null,
+    "epsReported": 3.07,
     "revExpected": 1817700000.0,
-    "revReported": null,
+    "revReported": 1932000000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
+   },
+   {
+    "symbol": "TTAN",
+    "name": "ServiceTitan, Inc.",
+    "date": "2026-12-03",
+    "time": "2026-12-03T16:06:17-05:00",
+    "session": "amc",
+    "period": "",
+    "epsExpected": 0.26,
+    "epsReported": 0.35,
+    "revExpected": 286548370.0,
+    "revReported": 295980000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "PATH",
     "name": "UiPath, Inc.",
     "date": "2026-12-03",
-    "time": "2026-12-03T16:00:00-05:00",
+    "time": "2026-12-03T16:10:00-05:00",
     "session": "amc",
-    "period": "Q3 2027",
+    "period": "",
     "epsExpected": 0.19,
-    "epsReported": null,
+    "epsReported": 0.21,
     "revExpected": 443019490.0,
+    "revReported": 461450000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
+   },
+   {
+    "symbol": "VSXY",
+    "name": "Victoria's Secret & Co.",
+    "date": "2026-12-03",
+    "time": "2026-12-03T07:31:54-05:00",
+    "session": "bmo",
+    "period": "",
+    "epsExpected": 0.05,
+    "epsReported": null,
+    "revExpected": 1606189350.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -603,20 +603,6 @@
     "revRepSrc": null
    },
    {
-    "symbol": "CNM",
-    "name": "Core & Main, Inc.",
-    "date": "2026-12-08",
-    "time": "2026-12-08T08:30:00-05:00",
-    "session": "bmo",
-    "period": "Q3 2026",
-    "epsExpected": 0.71,
-    "epsReported": null,
-    "revExpected": 2127804140.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
-   {
     "symbol": "NAVN",
     "name": "Navan, Inc.",
     "date": "2026-12-08",
@@ -626,6 +612,20 @@
     "epsExpected": 0.12,
     "epsReported": null,
     "revExpected": 254373360.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "CNM",
+    "name": "Core & Main, Inc.",
+    "date": "2026-12-08",
+    "time": "2026-12-08T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q3 2026",
+    "epsExpected": 0.71,
+    "epsReported": null,
+    "revExpected": 2127804140.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -645,20 +645,6 @@
     "revRepSrc": null
    },
    {
-    "symbol": "BRZE",
-    "name": "Braze, Inc.",
-    "date": "2026-12-08",
-    "time": "2026-12-08T16:00:00-05:00",
-    "session": "amc",
-    "period": "Q3 2027",
-    "epsExpected": 0.14,
-    "epsReported": null,
-    "revExpected": 229878490.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
-   {
     "symbol": "AVAV",
     "name": "AeroVironment, Inc.",
     "date": "2026-12-08",
@@ -668,6 +654,20 @@
     "epsExpected": 0.42,
     "epsReported": null,
     "revExpected": 509570250.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "BRZE",
+    "name": "Braze, Inc.",
+    "date": "2026-12-08",
+    "time": "2026-12-08T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q3 2027",
+    "epsExpected": 0.14,
+    "epsReported": null,
+    "revExpected": 229878490.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -809,7 +809,7 @@
     "time": "2026-12-10T16:00:00-05:00",
     "session": "amc",
     "period": "Q1 2027",
-    "epsExpected": 4.92,
+    "epsExpected": 4.93,
     "epsReported": null,
     "revExpected": 74519076690.0,
     "revReported": null,
@@ -854,6 +854,20 @@
     "epsExpected": 0.45,
     "epsReported": null,
     "revExpected": 308514170.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "UEC",
+    "name": "Uranium Energy Corp.",
+    "date": "2026-12-10",
+    "time": "2026-12-10T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q1 2027",
+    "epsExpected": null,
+    "epsReported": null,
+    "revExpected": 9501500.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -985,7 +999,7 @@
     "time": "2026-12-17T16:00:00-05:00",
     "session": "amc",
     "period": "Q1 2027",
-    "epsExpected": 38.25,
+    "epsExpected": 38.19,
     "epsReported": null,
     "revExpected": 61756168190.0,
     "revReported": null,
@@ -1086,6 +1100,64 @@
     "epsExpected": 1.21,
     "epsReported": null,
     "revExpected": 1560907930.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   }
+  ],
+  "2026-12-18": [
+   {
+    "symbol": "PAYX",
+    "name": "Paychex, Inc.",
+    "date": "2026-12-18",
+    "time": "2026-12-18T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q2 2027",
+    "epsExpected": 1.28,
+    "epsReported": null,
+    "revExpected": 1621750640.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "date": "2026-12-18",
+    "time": "2026-12-18T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 0.22,
+    "epsReported": null,
+    "revExpected": 6475505250.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "DRI",
+    "name": "Darden Restaurants, Inc.",
+    "date": "2026-12-18",
+    "time": "2026-12-18T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q2 2027",
+    "epsExpected": 2.25,
+    "epsReported": null,
+    "revExpected": 3273306910.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "CAG",
+    "name": "Conagra Brands, Inc.",
+    "date": "2026-12-18",
+    "time": "2026-12-18T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q2 2027",
+    "epsExpected": 0.34,
+    "epsReported": null,
+    "revExpected": 2922833920.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -1769,7 +1841,12 @@
   "LW": true,
   "KMX": true,
   "BB": false,
-  "KBH": true
+  "KBH": true,
+  "BF-B": true,
+  "PAYX": true,
+  "CCL": true,
+  "DRI": true,
+  "CAG": true
  },
  "revenueMismatch": {
   "NDAQ": true,
@@ -1803,6 +1880,13 @@
   "GBDC": true
  },
  "saved": [
+  {
+   "symbol": "BF-A",
+   "date": "2026-12-03",
+   "revExpected": 1042173880.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": null
+  },
   {
    "symbol": "DE",
    "date": "2026-11-25",
@@ -1951,69 +2035,6 @@
    "epsExpected": 2.61
   },
   {
-   "symbol": "HPE",
-   "date": "2026-11-23",
-   "revExpected": 14406617280.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.29
-  },
-  {
-   "symbol": "A",
-   "date": "2026-11-23",
-   "revExpected": 1988948880.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.73
-  },
-  {
-   "symbol": "ZM",
-   "date": "2026-11-23",
-   "revExpected": 1279065040.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.5
-  },
-  {
-   "symbol": "J",
-   "date": "2026-11-23",
-   "revExpected": 3893501990.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 2.12
-  },
-  {
-   "symbol": "SMTC",
-   "date": "2026-11-23",
-   "revExpected": 416428910.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.13
-  },
-  {
-   "symbol": "IESC",
-   "date": "2026-11-23",
-   "revExpected": 1148000000.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 2.81
-  },
-  {
-   "symbol": "AMTM",
-   "date": "2026-11-23",
-   "revExpected": 3698768890.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.66
-  },
-  {
-   "symbol": "SYM",
-   "date": "2026-11-23",
-   "revExpected": 774358220.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.16
-  },
-  {
-   "symbol": "CENT",
-   "date": "2026-11-23",
-   "revExpected": 607300000.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": -0.06
-  },
-  {
    "symbol": "KSS",
    "date": "2026-11-24",
    "revExpected": 3436440520.0,
@@ -2070,13 +2091,6 @@
    "epsExpected": 0.43
   },
   {
-   "symbol": "FRHC",
-   "date": "2026-11-23",
-   "revExpected": 0.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": null
-  },
-  {
    "symbol": "CENTA",
    "date": "2026-11-25",
    "revExpected": 607300000.0,
@@ -2110,13 +2124,6 @@
    "revExpected": 935180950.0,
    "revExpSrc": "yahoo",
    "epsExpected": 2.34
-  },
-  {
-   "symbol": "SNEX",
-   "date": "2026-11-23",
-   "revExpected": 0.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.92
   }
  ]
 }
