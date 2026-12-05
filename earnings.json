@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:03:44.355666-05:00",
+ "updated": "2026-12-04T20:01:38.994367-05:00",
  "days": {
   "2026-11-27": [],
   "2026-11-30": [
@@ -388,20 +388,6 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "GWRE",
-    "name": "Guidewire Software, Inc.",
-    "date": "2026-12-03",
-    "time": "2026-12-03T16:05:00-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.72,
-    "epsReported": 0.9,
-    "revExpected": 376242050.0,
-    "revReported": 381370000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
     "symbol": "COO",
     "name": "The Cooper Companies, Inc.",
     "date": "2026-12-03",
@@ -414,6 +400,20 @@
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
+   },
+   {
+    "symbol": "GWRE",
+    "name": "Guidewire Software, Inc.",
+    "date": "2026-12-03",
+    "time": "2026-12-03T16:05:00-05:00",
+    "session": "amc",
+    "period": "",
+    "epsExpected": 0.72,
+    "epsReported": 0.9,
+    "revExpected": 376242050.0,
+    "revReported": 381370000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "HRL",
@@ -645,20 +645,6 @@
     "revRepSrc": null
    },
    {
-    "symbol": "AVAV",
-    "name": "AeroVironment, Inc.",
-    "date": "2026-12-08",
-    "time": "2026-12-08T16:00:00-05:00",
-    "session": "amc",
-    "period": "Q2 2027",
-    "epsExpected": 0.42,
-    "epsReported": null,
-    "revExpected": 509570250.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
-   {
     "symbol": "BRZE",
     "name": "Braze, Inc.",
     "date": "2026-12-08",
@@ -668,6 +654,20 @@
     "epsExpected": 0.14,
     "epsReported": null,
     "revExpected": 229878490.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "AVAV",
+    "name": "AeroVironment, Inc.",
+    "date": "2026-12-08",
+    "time": "2026-12-08T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q2 2027",
+    "epsExpected": 0.42,
+    "epsReported": null,
+    "revExpected": 509570250.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -1846,7 +1846,8 @@
   "PAYX": true,
   "CCL": true,
   "DRI": true,
-  "CAG": true
+  "CAG": true,
+  "KEN": false
  },
  "revenueMismatch": {
   "NDAQ": true,
