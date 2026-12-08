@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-07T10:30:05.685159-05:00",
+ "updated": "2026-12-08T00:06:20.995442-05:00",
  "days": {
-  "2026-11-30": [
-   {
-    "symbol": "NTAP",
-    "name": "NetApp, Inc.",
-    "date": "2026-11-30",
-    "time": "2026-11-30T19:00:00-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 2.61,
-    "epsReported": 2.84,
-    "revExpected": 2106108910.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
-   {
-    "symbol": "RBRK",
-    "name": "Rubrik, Inc.",
-    "date": "2026-11-30",
-    "time": "2026-11-30T16:09:11-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.08,
-    "epsReported": 0.27,
-    "revExpected": 430191250.0,
-    "revReported": 461514000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   }
-  ],
   "2026-12-01": [
    {
     "symbol": "MRVL",
@@ -131,16 +101,16 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "ASAN",
-    "name": "Asana, Inc.",
+    "symbol": "NCNO",
+    "name": "nCino, Inc.",
     "date": "2026-12-01",
-    "time": "2026-12-01T16:07:00-05:00",
+    "time": "2026-12-01T16:07:22-05:00",
     "session": "amc",
     "period": "",
-    "epsExpected": 0.08,
-    "epsReported": 0.09,
-    "revExpected": 218117600.0,
-    "revReported": 219260000.0,
+    "epsExpected": 0.33,
+    "epsReported": 0.27,
+    "revExpected": 162604360.0,
+    "revReported": 163550000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -159,16 +129,16 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "NCNO",
-    "name": "nCino, Inc.",
+    "symbol": "ASAN",
+    "name": "Asana, Inc.",
     "date": "2026-12-01",
-    "time": "2026-12-01T16:07:22-05:00",
+    "time": "2026-12-01T16:07:00-05:00",
     "session": "amc",
     "period": "",
-    "epsExpected": 0.33,
-    "epsReported": 0.27,
-    "revExpected": 162604360.0,
-    "revReported": 163550000.0,
+    "epsExpected": 0.08,
+    "epsReported": 0.09,
+    "revExpected": 218117600.0,
+    "revReported": 219260000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    }
@@ -217,20 +187,6 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "FIVE",
-    "name": "Five Below, Inc.",
-    "date": "2026-12-02",
-    "time": "2026-12-02T16:09:37-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 1.22,
-    "epsReported": 1.55,
-    "revExpected": 1243781160.0,
-    "revReported": 1301580000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
     "symbol": "DCI",
     "name": "Donaldson Company, Inc.",
     "date": "2026-12-02",
@@ -241,6 +197,20 @@
     "epsReported": 1.07,
     "revExpected": 1015806200.0,
     "revReported": 1028700000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
+   },
+   {
+    "symbol": "FIVE",
+    "name": "Five Below, Inc.",
+    "date": "2026-12-02",
+    "time": "2026-12-02T16:09:37-05:00",
+    "session": "amc",
+    "period": "",
+    "epsExpected": 1.22,
+    "epsReported": 1.55,
+    "revExpected": 1243781160.0,
+    "revReported": 1301580000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -500,22 +470,6 @@
    }
   ],
   "2026-12-04": [],
-  "2026-12-07": [
-   {
-    "symbol": "TOL",
-    "name": "Toll Brothers, Inc.",
-    "date": "2026-12-07",
-    "time": "2026-12-07T16:00:00-05:00",
-    "session": "amc",
-    "period": "Q4 2026",
-    "epsExpected": 4.85,
-    "epsReported": null,
-    "revExpected": 3517146600.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   }
-  ],
   "2026-12-08": [
    {
     "symbol": "SNPS",
@@ -538,7 +492,7 @@
     "time": "2026-12-08T08:30:00-05:00",
     "session": "bmo",
     "period": "Q1 2027",
-    "epsExpected": 35.3,
+    "epsExpected": 35.14,
     "epsReported": null,
     "revExpected": 4947211980.0,
     "revReported": null,
@@ -778,7 +732,7 @@
     "time": "2026-12-09T08:30:00-05:00",
     "session": "bmo",
     "period": "Q1 2027",
-    "epsExpected": 0.41,
+    "epsExpected": 0.42,
     "epsReported": null,
     "revExpected": 2558863330.0,
     "revReported": null,
@@ -988,20 +942,6 @@
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
-   },
-   {
-    "symbol": "WS",
-    "name": "Worthington Steel, Inc.",
-    "date": "2026-12-16",
-    "time": "2026-12-16T16:00:00-05:00",
-    "session": "amc",
-    "period": "Q2 2027",
-    "epsExpected": 0.84,
-    "epsReported": null,
-    "revExpected": 2821300000.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
    }
   ],
   "2026-12-17": [
@@ -1012,7 +952,7 @@
     "time": "2026-12-17T16:00:00-05:00",
     "session": "amc",
     "period": "Q1 2027",
-    "epsExpected": 38.19,
+    "epsExpected": 38.26,
     "epsReported": null,
     "revExpected": 61756168190.0,
     "revReported": null,
@@ -1126,7 +1066,7 @@
     "time": "2026-12-18T08:30:00-05:00",
     "session": "bmo",
     "period": "Q2 2027",
-    "epsExpected": 1.28,
+    "epsExpected": 1.27,
     "epsReported": null,
     "revExpected": 1621750640.0,
     "revReported": null,
@@ -1161,7 +1101,8 @@
     "revExpSrc": "yahoo",
     "revRepSrc": null
    }
-  ]
+  ],
+  "2026-12-22": []
  },
  "companies": {
   "PG": true,
@@ -1880,6 +1821,34 @@
   "GBDC": true
  },
  "saved": [
+  {
+   "symbol": "NTAP",
+   "date": "2026-11-30",
+   "revExpected": 2106108910.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 2.61
+  },
+  {
+   "symbol": "RBRK",
+   "date": "2026-11-30",
+   "revExpected": 430191250.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.08
+  },
+  {
+   "symbol": "TOL",
+   "date": "2026-12-07",
+   "revExpected": 3517146600.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 4.85
+  },
+  {
+   "symbol": "WS",
+   "date": "2026-12-16",
+   "revExpected": 2821300000.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.84
+  },
   {
    "symbol": "CAG",
    "date": "2026-12-18",
