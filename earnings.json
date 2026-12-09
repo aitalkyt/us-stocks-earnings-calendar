@@ -1,148 +1,6 @@
 {
- "updated": "2026-12-08T23:51:01.366244-05:00",
+ "updated": "2026-12-09T16:10:20.299712-05:00",
  "days": {
-  "2026-12-01": [
-   {
-    "symbol": "MRVL",
-    "name": "Marvell Technology, Inc.",
-    "date": "2026-12-01",
-    "time": "2026-12-01T16:06:11-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 1.1,
-    "epsReported": 1.11,
-    "revExpected": 3156204700.0,
-    "revReported": 3155200000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "OKTA",
-    "name": "Okta, Inc.",
-    "date": "2026-12-01",
-    "time": "2026-12-01T16:02:42-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.93,
-    "epsReported": 1.04,
-    "revExpected": 816171110.0,
-    "revReported": 834000000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "CPRT",
-    "name": "Copart, Inc.",
-    "date": "2026-12-01",
-    "time": "2026-12-01T06:30:40-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 0.39,
-    "epsReported": 0.37,
-    "revExpected": 1190866710.0,
-    "revReported": 1210944000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "MDB",
-    "name": "MongoDB, Inc.",
-    "date": "2026-12-01",
-    "time": "2026-12-01T16:06:27-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 1.61,
-    "epsReported": 1.68,
-    "revExpected": 761773220.0,
-    "revReported": 781700000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "GTLB",
-    "name": "GitLab Inc.",
-    "date": "2026-12-01",
-    "time": "2026-12-01T16:13:10-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.2,
-    "epsReported": 0.24,
-    "revExpected": 282741150.0,
-    "revReported": 293610000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "HQY",
-    "name": "HealthEquity, Inc.",
-    "date": "2026-12-01",
-    "time": "2026-12-01T16:03:35-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 1.15,
-    "epsReported": 1.28,
-    "revExpected": 347256970.0,
-    "revReported": 350160000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "BOX",
-    "name": "Box, Inc.",
-    "date": "2026-12-01",
-    "time": "2026-12-01T16:05:15-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.39,
-    "epsReported": 0.44,
-    "revExpected": 329034960.0,
-    "revReported": 333050000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "VSTS",
-    "name": "Vestis Corporation",
-    "date": "2026-12-01",
-    "time": "2026-12-01T07:07:52-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 0.17,
-    "epsReported": 0.21,
-    "revExpected": null,
-    "revReported": 661816000.0,
-    "revExpSrc": null,
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "ASAN",
-    "name": "Asana, Inc.",
-    "date": "2026-12-01",
-    "time": "2026-12-01T16:07:00-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.08,
-    "epsReported": 0.09,
-    "revExpected": 218117600.0,
-    "revReported": 219260000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "NCNO",
-    "name": "nCino, Inc.",
-    "date": "2026-12-01",
-    "time": "2026-12-01T16:07:22-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.33,
-    "epsReported": 0.27,
-    "revExpected": 162604360.0,
-    "revReported": 163550000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   }
-  ],
   "2026-12-02": [
    {
     "symbol": "CRM",
@@ -357,6 +215,20 @@
     "revRepSrc": "finnhub"
    },
    {
+    "symbol": "COO",
+    "name": "The Cooper Companies, Inc.",
+    "date": "2026-12-03",
+    "time": "2026-12-03T16:25:48-05:00",
+    "session": "amc",
+    "period": "",
+    "epsExpected": 1.07,
+    "epsReported": 1.08,
+    "revExpected": 1067935900.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
     "symbol": "GWRE",
     "name": "Guidewire Software, Inc.",
     "date": "2026-12-03",
@@ -383,20 +255,6 @@
     "revReported": 314680000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "COO",
-    "name": "The Cooper Companies, Inc.",
-    "date": "2026-12-03",
-    "time": "2026-12-03T16:25:48-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 1.07,
-    "epsReported": 1.08,
-    "revExpected": 1067935900.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
    },
    {
     "symbol": "HRL",
@@ -600,20 +458,6 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "OLLI",
-    "name": "Ollie's Bargain Outlet Holdings, Inc.",
-    "date": "2026-12-08",
-    "time": "2026-12-08T07:05:19-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 0.78,
-    "epsReported": 0.8,
-    "revExpected": 677608890.0,
-    "revReported": 680160000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
     "symbol": "AVAV",
     "name": "AeroVironment, Inc.",
     "date": "2026-12-08",
@@ -624,6 +468,20 @@
     "epsReported": 0.89,
     "revExpected": 509570250.0,
     "revReported": 549470000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
+   },
+   {
+    "symbol": "OLLI",
+    "name": "Ollie's Bargain Outlet Holdings, Inc.",
+    "date": "2026-12-08",
+    "time": "2026-12-08T07:05:19-05:00",
+    "session": "bmo",
+    "period": "",
+    "epsExpected": 0.78,
+    "epsReported": 0.8,
+    "revExpected": 677608890.0,
+    "revReported": 680160000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -642,20 +500,6 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "KFY",
-    "name": "Korn Ferry",
-    "date": "2026-12-08",
-    "time": "2026-12-08T06:45:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 1.36,
-    "epsReported": 1.42,
-    "revExpected": 870874800.0,
-    "revReported": 887840000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
     "symbol": "ASO",
     "name": "Academy Sports and Outdoors, Inc.",
     "date": "2026-12-08",
@@ -670,16 +514,16 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "BRC",
-    "name": "Brady Corporation",
+    "symbol": "KFY",
+    "name": "Korn Ferry",
     "date": "2026-12-08",
-    "time": "2026-12-08T06:00:00-05:00",
+    "time": "2026-12-08T06:45:00-05:00",
     "session": "bmo",
     "period": "",
-    "epsExpected": 1.41,
-    "epsReported": 1.6,
-    "revExpected": 705756000.0,
-    "revReported": 726430000.0,
+    "epsExpected": 1.36,
+    "epsReported": 1.42,
+    "revExpected": 870874800.0,
+    "revReported": 887840000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -696,6 +540,20 @@
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
+   },
+   {
+    "symbol": "BRC",
+    "name": "Brady Corporation",
+    "date": "2026-12-08",
+    "time": "2026-12-08T06:00:00-05:00",
+    "session": "bmo",
+    "period": "",
+    "epsExpected": 1.41,
+    "epsReported": 1.6,
+    "revExpected": 705756000.0,
+    "revReported": 726430000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
    }
   ],
   "2026-12-09": [
@@ -731,29 +589,29 @@
     "symbol": "CHWY",
     "name": "Chewy, Inc.",
     "date": "2026-12-09",
-    "time": "2026-12-09T08:30:00-05:00",
+    "time": "2026-12-09T07:05:00-05:00",
     "session": "bmo",
-    "period": "Q3 2026",
-    "epsExpected": 0.3,
-    "epsReported": null,
+    "period": "",
+    "epsExpected": 0.39,
+    "epsReported": 0.39,
     "revExpected": 3341447770.0,
-    "revReported": null,
+    "revReported": 3375100000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "CPB",
     "name": "The Campbell's Company",
     "date": "2026-12-09",
-    "time": "2026-12-09T08:30:00-05:00",
+    "time": "2026-12-09T07:15:00-05:00",
     "session": "bmo",
-    "period": "Q1 2027",
+    "period": "",
     "epsExpected": 0.42,
-    "epsReported": null,
+    "epsReported": 0.45,
     "revExpected": 2558863330.0,
-    "revReported": null,
+    "revReported": 2643000000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "MTN",
@@ -1038,7 +896,7 @@
     "time": "2026-12-17T08:30:00-05:00",
     "session": "bmo",
     "period": "Q3 2027",
-    "epsExpected": 0.37,
+    "epsExpected": 0.4,
     "epsReported": null,
     "revExpected": 6680461940.0,
     "revReported": null,
@@ -1082,7 +940,7 @@
     "time": "2026-12-18T08:30:00-05:00",
     "session": "bmo",
     "period": "Q2 2027",
-    "epsExpected": 2.25,
+    "epsExpected": 2.26,
     "epsReported": null,
     "revExpected": 3273306910.0,
     "revReported": null,
@@ -1838,6 +1696,69 @@
   "GBDC": true
  },
  "saved": [
+  {
+   "symbol": "MRVL",
+   "date": "2026-12-01",
+   "revExpected": 3156204700.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 1.1
+  },
+  {
+   "symbol": "OKTA",
+   "date": "2026-12-01",
+   "revExpected": 816171110.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.93
+  },
+  {
+   "symbol": "CPRT",
+   "date": "2026-12-01",
+   "revExpected": 1190866710.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.39
+  },
+  {
+   "symbol": "MDB",
+   "date": "2026-12-01",
+   "revExpected": 761773220.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 1.61
+  },
+  {
+   "symbol": "GTLB",
+   "date": "2026-12-01",
+   "revExpected": 282741150.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.2
+  },
+  {
+   "symbol": "HQY",
+   "date": "2026-12-01",
+   "revExpected": 347256970.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 1.15
+  },
+  {
+   "symbol": "BOX",
+   "date": "2026-12-01",
+   "revExpected": 329034960.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.39
+  },
+  {
+   "symbol": "ASAN",
+   "date": "2026-12-01",
+   "revExpected": 218117600.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.08
+  },
+  {
+   "symbol": "NCNO",
+   "date": "2026-12-01",
+   "revExpected": 162604360.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.33
+  },
   {
    "symbol": "KBH",
    "date": "2026-12-17",
