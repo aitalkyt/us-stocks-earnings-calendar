@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:55:45.243520-05:00",
+ "updated": "2026-12-11T18:37:58.933300-05:00",
  "days": {
   "2026-12-04": [],
   "2026-12-07": [
@@ -118,20 +118,6 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "AVAV",
-    "name": "AeroVironment, Inc.",
-    "date": "2026-12-08",
-    "time": "2026-12-08T16:10:00-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.42,
-    "epsReported": 0.89,
-    "revExpected": 509570250.0,
-    "revReported": 549470000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
     "symbol": "CNM",
     "name": "Core & Main, Inc.",
     "date": "2026-12-08",
@@ -142,6 +128,20 @@
     "epsReported": 0.91,
     "revExpected": 2127804140.0,
     "revReported": 2125000000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
+   },
+   {
+    "symbol": "AVAV",
+    "name": "AeroVironment, Inc.",
+    "date": "2026-12-08",
+    "time": "2026-12-08T16:10:00-05:00",
+    "session": "amc",
+    "period": "",
+    "epsExpected": 0.42,
+    "epsReported": 0.89,
+    "revExpected": 509570250.0,
+    "revReported": 549470000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -188,20 +188,6 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "ASO",
-    "name": "Academy Sports and Outdoors, Inc.",
-    "date": "2026-12-08",
-    "time": "2026-12-08T08:00:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 1.32,
-    "epsReported": 1.29,
-    "revExpected": 1438593810.0,
-    "revReported": 1444670000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
     "symbol": "BRC",
     "name": "Brady Corporation",
     "date": "2026-12-08",
@@ -212,6 +198,20 @@
     "epsReported": 1.6,
     "revExpected": 705756000.0,
     "revReported": 726430000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
+   },
+   {
+    "symbol": "ASO",
+    "name": "Academy Sports and Outdoors, Inc.",
+    "date": "2026-12-08",
+    "time": "2026-12-08T08:00:00-05:00",
+    "session": "bmo",
+    "period": "",
+    "epsExpected": 1.32,
+    "epsReported": 1.29,
+    "revExpected": 1438593810.0,
+    "revReported": 1444670000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -500,7 +500,7 @@
     "time": "2026-12-17T16:00:00-05:00",
     "session": "amc",
     "period": "Q1 2027",
-    "epsExpected": 38.28,
+    "epsExpected": 38.29,
     "epsReported": null,
     "revExpected": 61756168190.0,
     "revReported": null,
@@ -542,7 +542,7 @@
     "time": "2026-12-17T08:30:00-05:00",
     "session": "bmo",
     "period": "Q2 2027",
-    "epsExpected": 0.94,
+    "epsExpected": 0.93,
     "epsReported": null,
     "revExpected": 4710225010.0,
     "revReported": null,
