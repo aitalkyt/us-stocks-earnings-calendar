@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-11T18:37:58.933300-05:00",
+ "updated": "2026-12-12T09:52:32.160137-05:00",
  "days": {
-  "2026-12-04": [],
   "2026-12-07": [
    {
     "symbol": "TOL",
@@ -1513,69 +1512,6 @@
    "epsExpected": 0.5
   },
   {
-   "symbol": "MRVL",
-   "date": "2026-12-01",
-   "revExpected": 3156204700.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.1
-  },
-  {
-   "symbol": "OKTA",
-   "date": "2026-12-01",
-   "revExpected": 816171110.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.93
-  },
-  {
-   "symbol": "CPRT",
-   "date": "2026-12-01",
-   "revExpected": 1190866710.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.39
-  },
-  {
-   "symbol": "MDB",
-   "date": "2026-12-01",
-   "revExpected": 761773220.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.61
-  },
-  {
-   "symbol": "GTLB",
-   "date": "2026-12-01",
-   "revExpected": 282741150.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.2
-  },
-  {
-   "symbol": "HQY",
-   "date": "2026-12-01",
-   "revExpected": 347256970.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.15
-  },
-  {
-   "symbol": "BOX",
-   "date": "2026-12-01",
-   "revExpected": 329034960.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.39
-  },
-  {
-   "symbol": "ASAN",
-   "date": "2026-12-01",
-   "revExpected": 218117600.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.08
-  },
-  {
-   "symbol": "NCNO",
-   "date": "2026-12-01",
-   "revExpected": 162604360.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.33
-  },
-  {
    "symbol": "KBH",
    "date": "2026-12-17",
    "revExpected": 1560907930.0,
@@ -1632,13 +1568,6 @@
    "epsExpected": 0.34
   },
   {
-   "symbol": "NTAP",
-   "date": "2026-12-01",
-   "revExpected": 2106108910.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 2.61
-  },
-  {
    "symbol": "UNFI",
    "date": "2026-12-08",
    "revExpected": 7801405560.0,
@@ -1660,13 +1589,6 @@
    "epsExpected": null
   },
   {
-   "symbol": "CRWD",
-   "date": "2026-12-01",
-   "revExpected": 1528559430.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.31
-  },
-  {
    "symbol": "ZS",
    "date": "2026-12-02",
    "revExpected": 938160410.0,
@@ -1679,13 +1601,6 @@
    "revExpected": 2260028250.0,
    "revExpSrc": "yahoo",
    "epsExpected": 2.54
-  },
-  {
-   "symbol": "AEO",
-   "date": "2026-12-01",
-   "revExpected": 1449802610.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.43
   }
  ]
 }
