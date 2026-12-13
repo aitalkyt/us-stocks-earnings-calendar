@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:28:28.539347-05:00",
+ "updated": "2026-12-13T18:51:35.047943-05:00",
  "days": {
   "2026-12-07": [
    {
@@ -12,7 +12,7 @@
     "epsExpected": 4.85,
     "epsReported": 4.11,
     "revExpected": 3517146600.0,
-    "revReported": 3633860000.0,
+    "revReported": 3547445000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    }
@@ -28,7 +28,7 @@
     "epsExpected": 4.13,
     "epsReported": 4.42,
     "revExpected": 2561772130.0,
-    "revReported": 2612350000.0,
+    "revReported": 2612353000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -42,7 +42,7 @@
     "epsExpected": 35.14,
     "epsReported": 37.51,
     "revExpected": 4947211980.0,
-    "revReported": 4961540000.0,
+    "revReported": 4961535000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -70,9 +70,9 @@
     "epsExpected": 5.73,
     "epsReported": 5.95,
     "revExpected": 5550812120.0,
-    "revReported": 5879080000.0,
+    "revReported": null,
     "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
+    "revRepSrc": null
    },
    {
     "symbol": "SAIL",
@@ -84,7 +84,7 @@
     "epsExpected": 0.08,
     "epsReported": 0.08,
     "revExpected": 328419540.0,
-    "revReported": 328550000.0,
+    "revReported": 328554000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -98,9 +98,9 @@
     "epsExpected": 0.33,
     "epsReported": 0.3,
     "revExpected": 782325000.0,
-    "revReported": null,
+    "revReported": 746000000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "NAVN",
@@ -112,7 +112,7 @@
     "epsExpected": 0.12,
     "epsReported": 0.16,
     "revExpected": 254373360.0,
-    "revReported": 273470000.0,
+    "revReported": 273474000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -154,7 +154,7 @@
     "epsExpected": 0.78,
     "epsReported": 0.8,
     "revExpected": 677608890.0,
-    "revReported": 680160000.0,
+    "revReported": 680158000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -168,7 +168,7 @@
     "epsExpected": 0.14,
     "epsReported": 0.17,
     "revExpected": 229878490.0,
-    "revReported": 236730000.0,
+    "revReported": 236726000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -182,7 +182,7 @@
     "epsExpected": 1.36,
     "epsReported": 1.42,
     "revExpected": 870874800.0,
-    "revReported": 887840000.0,
+    "revReported": 887844000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -196,7 +196,7 @@
     "epsExpected": 1.41,
     "epsReported": 1.6,
     "revExpected": 705756000.0,
-    "revReported": 726430000.0,
+    "revReported": 726431000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -210,7 +210,7 @@
     "epsExpected": 1.32,
     "epsReported": 1.29,
     "revExpected": 1438593810.0,
-    "revReported": 1444670000.0,
+    "revReported": 1444665000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -224,9 +224,9 @@
     "epsExpected": 0.11,
     "epsReported": 0.03,
     "revExpected": 2272235350.0,
-    "revReported": null,
+    "revReported": 2125905000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    }
   ],
   "2026-12-09": [
@@ -268,9 +268,9 @@
     "epsExpected": 0.39,
     "epsReported": 0.39,
     "revExpected": 3341447770.0,
-    "revReported": 3375100000.0,
+    "revReported": null,
     "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
+    "revRepSrc": null
    },
    {
     "symbol": "CPB",
@@ -296,7 +296,7 @@
     "epsExpected": -5.57,
     "epsReported": -5.83,
     "revExpected": 275503460.0,
-    "revReported": 275940000.0,
+    "revReported": 275943000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    }
@@ -312,9 +312,9 @@
     "epsExpected": 4.94,
     "epsReported": 5.66,
     "revExpected": 74519076690.0,
-    "revReported": 75767000000.0,
+    "revReported": null,
     "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
+    "revRepSrc": null
    },
    {
     "symbol": "CIEN",
@@ -326,7 +326,7 @@
     "epsExpected": 2.08,
     "epsReported": 1.89,
     "revExpected": 1759664870.0,
-    "revReported": 1797580000.0,
+    "revReported": 1797581000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -354,9 +354,9 @@
     "epsExpected": 0.45,
     "epsReported": 0.36,
     "revExpected": 308514170.0,
-    "revReported": null,
+    "revReported": 310879000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "UEC",
