@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-14T09:16:14.826725-05:00",
+ "updated": "2026-12-15T06:34:01.185555-05:00",
  "days": {
-  "2026-12-07": [
-   {
-    "symbol": "TOL",
-    "name": "Toll Brothers, Inc.",
-    "date": "2026-12-07",
-    "time": "2026-12-07T16:39:50-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 4.85,
-    "epsReported": 4.11,
-    "revExpected": 3517146600.0,
-    "revReported": 3547445000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   }
-  ],
   "2026-12-08": [
    {
     "symbol": "SNPS",
@@ -215,16 +199,16 @@
     "revRepSrc": "finnhub"
    },
    {
-    "symbol": "THO",
-    "name": "THOR Industries, Inc.",
+    "symbol": "UNFI",
+    "name": "United Natural Foods, Inc.",
     "date": "2026-12-08",
-    "time": "2026-12-08T06:30:00-05:00",
+    "time": "2026-12-08T07:00:00-05:00",
     "session": "bmo",
     "period": "",
-    "epsExpected": 0.11,
-    "epsReported": 0.03,
-    "revExpected": 2272235350.0,
-    "revReported": 2125905000.0,
+    "epsExpected": 0.68,
+    "epsReported": 0.81,
+    "revExpected": 7801405560.0,
+    "revReported": 7777000000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    }
@@ -378,15 +362,15 @@
     "symbol": "ORCL",
     "name": "Oracle Corporation",
     "date": "2026-12-14",
-    "time": "2026-12-14T16:00:00-05:00",
+    "time": "2026-12-14T16:05:00-05:00",
     "session": "amc",
-    "period": "Q2 2027",
+    "period": "",
     "epsExpected": 1.89,
-    "epsReported": null,
+    "epsReported": 2.04,
     "revExpected": 21325430780.0,
-    "revReported": null,
+    "revReported": 22089000000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    }
   ],
   "2026-12-15": [
@@ -499,7 +483,7 @@
     "time": "2026-12-17T16:00:00-05:00",
     "session": "amc",
     "period": "Q1 2027",
-    "epsExpected": 38.36,
+    "epsExpected": 38.44,
     "epsReported": null,
     "revExpected": 61756168190.0,
     "revReported": null,
@@ -555,7 +539,7 @@
     "time": "2026-12-17T08:30:00-05:00",
     "session": "bmo",
     "period": "Q1 2027",
-    "epsExpected": 5.01,
+    "epsExpected": 5.0,
     "epsReported": null,
     "revExpected": 643570990.0,
     "revReported": null,
@@ -1323,7 +1307,8 @@
   "CCL": true,
   "DRI": true,
   "CAG": true,
-  "KEN": false
+  "KEN": false,
+  "ABVX": false
  },
  "revenueMismatch": {
   "NDAQ": true,
@@ -1357,6 +1342,20 @@
   "GBDC": true
  },
  "saved": [
+  {
+   "symbol": "TOL",
+   "date": "2026-12-07",
+   "revExpected": 3517146600.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 4.85
+  },
+  {
+   "symbol": "THO",
+   "date": "2026-12-08",
+   "revExpected": 2272235350.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.11
+  },
   {
    "symbol": "LW",
    "date": "2026-12-17",
@@ -1412,13 +1411,6 @@
    "revExpected": 166866670.0,
    "revExpSrc": "yahoo",
    "epsExpected": 0.34
-  },
-  {
-   "symbol": "UNFI",
-   "date": "2026-12-08",
-   "revExpected": 7801405560.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.68
   },
   {
    "symbol": "UEC",
