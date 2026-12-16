@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:59:20.994274-05:00",
+ "updated": "2026-12-16T12:18:54.342370-05:00",
  "days": {
   "2026-12-09": [
    {
@@ -210,15 +210,15 @@
     "symbol": "JBL",
     "name": "Jabil Inc.",
     "date": "2026-12-16",
-    "time": "2026-12-16T08:30:00-05:00",
+    "time": "2026-12-16T07:30:00-05:00",
     "session": "bmo",
-    "period": "Q1 2027",
+    "period": "",
     "epsExpected": 4.05,
-    "epsReported": null,
+    "epsReported": 4.96,
     "revExpected": 11013646260.0,
-    "revReported": null,
+    "revReported": 12546000000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "LEN",
@@ -238,11 +238,11 @@
     "symbol": "TTC",
     "name": "The Toro Company",
     "date": "2026-12-16",
-    "time": "2026-12-16T08:30:00-05:00",
+    "time": "2026-12-16T08:07:03-05:00",
     "session": "bmo",
-    "period": "Q4 2026",
+    "period": "",
     "epsExpected": 0.98,
-    "epsReported": null,
+    "epsReported": 1.03,
     "revExpected": 1108087670.0,
     "revReported": null,
     "revExpSrc": "yahoo",
@@ -252,15 +252,15 @@
     "symbol": "ABM",
     "name": "ABM Industries Incorporated",
     "date": "2026-12-16",
-    "time": "2026-12-16T08:30:00-05:00",
+    "time": "2026-12-16T06:58:00-05:00",
     "session": "bmo",
-    "period": "Q4 2026",
+    "period": "",
     "epsExpected": 1.25,
-    "epsReported": null,
+    "epsReported": 1.34,
     "revExpected": 2370691610.0,
-    "revReported": null,
+    "revReported": 2427800000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    }
   ],
   "2026-12-17": [
