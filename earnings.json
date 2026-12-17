@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-16T19:10:32.988411-05:00",
+ "updated": "2026-12-17T00:58:10.113474-05:00",
  "days": {
-  "2026-12-09": [
-   {
-    "symbol": "AVGO",
-    "name": "Broadcom Inc.",
-    "date": "2026-12-09",
-    "time": "2026-12-09T16:17:56-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 3.83,
-    "epsReported": 3.91,
-    "revExpected": 34903482540.0,
-    "revReported": 35442000000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "ADBE",
-    "name": "Adobe Inc.",
-    "date": "2026-12-09",
-    "time": "2026-12-09T16:05:50-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 6.33,
-    "epsReported": 6.38,
-    "revExpected": 6830578620.0,
-    "revReported": 6866000000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "CHWY",
-    "name": "Chewy, Inc.",
-    "date": "2026-12-09",
-    "time": "2026-12-09T07:05:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 0.39,
-    "epsReported": 0.39,
-    "revExpected": 3341447770.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
-   {
-    "symbol": "CPB",
-    "name": "The Campbell's Company",
-    "date": "2026-12-09",
-    "time": "2026-12-09T07:15:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 0.42,
-    "epsReported": 0.45,
-    "revExpected": 2558863330.0,
-    "revReported": 2643000000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "MTN",
-    "name": "Vail Resorts, Inc.",
-    "date": "2026-12-09",
-    "time": "2026-12-09T16:06:33-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": -5.57,
-    "epsReported": -5.83,
-    "revExpected": 275503460.0,
-    "revReported": 275943000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   }
-  ],
   "2026-12-10": [
    {
     "symbol": "COST",
@@ -217,6 +145,20 @@
     "epsReported": 4.96,
     "revExpected": 11013646260.0,
     "revReported": 12546000000.0,
+    "revExpSrc": "yahoo",
+    "revRepSrc": "finnhub"
+   },
+   {
+    "symbol": "LEN",
+    "name": "Lennar Corporation",
+    "date": "2026-12-16",
+    "time": "2026-12-16T16:34:25-05:00",
+    "session": "amc",
+    "period": "",
+    "epsExpected": 1.43,
+    "epsReported": 0.79,
+    "revExpected": 8807713350.0,
+    "revReported": 7646150000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -1117,11 +1059,39 @@
  },
  "saved": [
   {
-   "symbol": "LEN",
-   "date": "2026-12-16",
-   "revExpected": 8807713350.0,
+   "symbol": "AVGO",
+   "date": "2026-12-09",
+   "revExpected": 34903482540.0,
    "revExpSrc": "yahoo",
-   "epsExpected": 1.43
+   "epsExpected": 3.83
+  },
+  {
+   "symbol": "ADBE",
+   "date": "2026-12-09",
+   "revExpected": 6830578620.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 6.33
+  },
+  {
+   "symbol": "CHWY",
+   "date": "2026-12-09",
+   "revExpected": 3341447770.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.39
+  },
+  {
+   "symbol": "CPB",
+   "date": "2026-12-09",
+   "revExpected": 2558863330.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.42
+  },
+  {
+   "symbol": "MTN",
+   "date": "2026-12-09",
+   "revExpected": 275503460.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": -5.57
   },
   {
    "symbol": "SNPS",
