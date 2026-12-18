@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-17T18:40:16.486819-05:00",
+ "updated": "2026-12-18T00:29:17.593154-05:00",
  "days": {
-  "2026-12-10": [
-   {
-    "symbol": "COST",
-    "name": "Costco Wholesale Corporation",
-    "date": "2026-12-10",
-    "time": "2026-12-10T16:15:00-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 4.94,
-    "epsReported": 5.66,
-    "revExpected": 74519076690.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
-   {
-    "symbol": "CIEN",
-    "name": "Ciena Corporation",
-    "date": "2026-12-10",
-    "time": "2026-12-10T07:00:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 2.08,
-    "epsReported": 1.89,
-    "revExpected": 1759664870.0,
-    "revReported": 1797581000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "yahoo"
-   },
-   {
-    "symbol": "PL",
-    "name": "Planet Labs PBC",
-    "date": "2026-12-10",
-    "time": "2026-12-10T16:05:17-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": -0.02,
-    "epsReported": 0.01,
-    "revExpected": 104285270.0,
-    "revReported": 107070000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "yahoo"
-   },
-   {
-    "symbol": "FIZZ",
-    "name": "National Beverage Corp.",
-    "date": "2026-12-10",
-    "time": "2026-12-10T17:00:00-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.45,
-    "epsReported": 0.36,
-    "revExpected": 308514170.0,
-    "revReported": 310879000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "yahoo"
-   },
-   {
-    "symbol": "UEC",
-    "name": "Uranium Energy Corp.",
-    "date": "2026-12-10",
-    "time": "2026-12-10T06:01:42-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": -0.01,
-    "epsReported": -0.09,
-    "revExpected": 9501500.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   }
-  ],
   "2026-12-14": [
    {
     "symbol": "ORCL",
@@ -219,6 +147,20 @@
     "revReported": 3066070000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
+   },
+   {
+    "symbol": "NKE",
+    "name": "NIKE, Inc.",
+    "date": "2026-12-17",
+    "time": "2026-12-17T16:15:00-05:00",
+    "session": "amc",
+    "period": "",
+    "epsExpected": 0.37,
+    "epsReported": 0.37,
+    "revExpected": 11099301000.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
    },
    {
     "symbol": "GIS",
@@ -1045,11 +987,39 @@
  },
  "saved": [
   {
-   "symbol": "NKE",
-   "date": "2026-12-17",
-   "revExpected": 11099301000.0,
+   "symbol": "COST",
+   "date": "2026-12-10",
+   "revExpected": 74519076690.0,
    "revExpSrc": "yahoo",
-   "epsExpected": 0.37
+   "epsExpected": 4.94
+  },
+  {
+   "symbol": "CIEN",
+   "date": "2026-12-10",
+   "revExpected": 1759664870.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 2.08
+  },
+  {
+   "symbol": "PL",
+   "date": "2026-12-10",
+   "revExpected": 104285270.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": -0.02
+  },
+  {
+   "symbol": "FIZZ",
+   "date": "2026-12-10",
+   "revExpected": 308514170.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.45
+  },
+  {
+   "symbol": "UEC",
+   "date": "2026-12-10",
+   "revExpected": 9501500.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": -0.01
   },
   {
    "symbol": "AVGO",
@@ -1190,13 +1160,6 @@
    "revExpected": 7801405560.0,
    "revExpSrc": "yahoo",
    "epsExpected": 0.68
-  },
-  {
-   "symbol": "TOL",
-   "date": "2026-12-07",
-   "revExpected": 3517146600.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 4.85
   },
   {
    "symbol": "THO",
