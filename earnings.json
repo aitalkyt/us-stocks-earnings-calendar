@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:29:08.494750-05:00",
+ "updated": "2026-12-20T18:37:54.965984-05:00",
  "days": {
   "2026-12-14": [
    {
@@ -56,9 +56,9 @@
     "epsExpected": 0.71,
     "epsReported": 0.9,
     "revExpected": 355985330.0,
-    "revReported": 381060000.0,
+    "revReported": null,
     "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
+    "revRepSrc": null
    }
   ],
   "2026-12-16": [
@@ -72,9 +72,9 @@
     "epsExpected": 4.05,
     "epsReported": 4.96,
     "revExpected": 11013646260.0,
-    "revReported": 12546000000.0,
+    "revReported": null,
     "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
+    "revRepSrc": null
    },
    {
     "symbol": "LEN",
@@ -86,9 +86,9 @@
     "epsExpected": 1.43,
     "epsReported": 0.79,
     "revExpected": 8807713350.0,
-    "revReported": 7646150000.0,
+    "revReported": null,
     "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
+    "revRepSrc": null
    },
    {
     "symbol": "TTC",
@@ -144,9 +144,9 @@
     "epsExpected": 1.36,
     "epsReported": 1.41,
     "revExpected": 3028590620.0,
-    "revReported": 3066070000.0,
+    "revReported": null,
     "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
+    "revRepSrc": null
    },
    {
     "symbol": "NKE",
@@ -186,9 +186,9 @@
     "epsExpected": 5.0,
     "epsReported": 5.25,
     "revExpected": 643570990.0,
-    "revReported": 643760000.0,
+    "revReported": null,
     "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
+    "revRepSrc": null
    },
    {
     "symbol": "KMX",
@@ -200,9 +200,9 @@
     "epsExpected": 0.4,
     "epsReported": 0.58,
     "revExpected": 6680461940.0,
-    "revReported": 6680300000.0,
+    "revReported": null,
     "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
+    "revRepSrc": null
    }
   ],
   "2026-12-18": [
@@ -216,9 +216,9 @@
     "epsExpected": 0.22,
     "epsReported": 0.24,
     "revExpected": 6475505250.0,
-    "revReported": 6463000000.0,
+    "revReported": null,
     "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
+    "revRepSrc": null
    },
    {
     "symbol": "DRI",
@@ -230,9 +230,9 @@
     "epsExpected": 2.25,
     "epsReported": 2.21,
     "revExpected": 3273306910.0,
-    "revReported": 3287300000.0,
+    "revReported": null,
     "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
+    "revRepSrc": null
    }
   ],
   "2026-12-22": [
