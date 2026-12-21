@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:31:50.476693-05:00",
+ "updated": "2026-12-21T18:03:51.881541-05:00",
  "days": {
   "2026-12-14": [
    {
@@ -56,7 +56,7 @@
     "epsExpected": 0.71,
     "epsReported": 0.9,
     "revExpected": 355985330.0,
-    "revReported": 381060000.0,
+    "revReported": 381061000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    }
@@ -86,7 +86,7 @@
     "epsExpected": 1.43,
     "epsReported": 0.79,
     "revExpected": 8807713350.0,
-    "revReported": 7646150000.0,
+    "revReported": 7646146000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -144,7 +144,7 @@
     "epsExpected": 1.36,
     "epsReported": 1.41,
     "revExpected": 3028590620.0,
-    "revReported": 3066070000.0,
+    "revReported": 3066067000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -158,9 +158,9 @@
     "epsExpected": 0.37,
     "epsReported": 0.37,
     "revExpected": 11099301000.0,
-    "revReported": null,
+    "revReported": 11023000000.0,
     "revExpSrc": "yahoo",
-    "revRepSrc": null
+    "revRepSrc": "finnhub"
    },
    {
     "symbol": "GIS",
@@ -186,7 +186,7 @@
     "epsExpected": 5.0,
     "epsReported": 5.25,
     "revExpected": 643570990.0,
-    "revReported": 643760000.0,
+    "revReported": 643756000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    },
@@ -200,7 +200,7 @@
     "epsExpected": 0.4,
     "epsReported": 0.58,
     "revExpected": 6680461940.0,
-    "revReported": 6680300000.0,
+    "revReported": 6680302000.0,
     "revExpSrc": "yahoo",
     "revRepSrc": "finnhub"
    }
