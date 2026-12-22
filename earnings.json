@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:48:07.282859-05:00",
+ "updated": "2026-12-22T10:55:23.268270-05:00",
  "days": {
   "2026-12-15": [
    {
@@ -220,20 +220,6 @@
    }
   ],
   "2026-12-22": [
-   {
-    "symbol": "PAYX",
-    "name": "Paychex, Inc.",
-    "date": "2026-12-22",
-    "time": "2026-12-22T08:30:00-05:00",
-    "session": "bmo",
-    "period": "Q2 2027",
-    "epsExpected": 1.28,
-    "epsReported": null,
-    "revExpected": 1621544760.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
    {
     "symbol": "KBH",
     "name": "KB Home",
@@ -1002,6 +988,13 @@
   "GBDC": true
  },
  "saved": [
+  {
+   "symbol": "PAYX",
+   "date": "2026-12-22",
+   "revExpected": 1621544760.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 1.28
+  },
   {
    "symbol": "ORCL",
    "date": "2026-12-14",
