@@ -1,50 +1,6 @@
 {
- "updated": "2026-12-22T21:27:05.944792-05:00",
+ "updated": "2026-12-23T06:32:25.197244-05:00",
  "days": {
-  "2026-12-15": [
-   {
-    "symbol": "HEI",
-    "name": "HEICO Corporation",
-    "date": "2026-12-15",
-    "time": "2026-12-15T16:50:37-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 1.64,
-    "epsReported": 1.77,
-    "revExpected": 1430967560.0,
-    "revReported": 1459144000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "yahoo"
-   },
-   {
-    "symbol": "NDSN",
-    "name": "Nordson Corporation",
-    "date": "2026-12-15",
-    "time": "2026-12-15T16:30:00-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 3.46,
-    "epsReported": 3.52,
-    "revExpected": 828750000.0,
-    "revReported": 848124000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "yahoo"
-   },
-   {
-    "symbol": "WOR",
-    "name": "Worthington Enterprises, Inc.",
-    "date": "2026-12-15",
-    "time": "2026-12-15T16:10:00-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.71,
-    "epsReported": 0.9,
-    "revExpected": 355985330.0,
-    "revReported": 381061000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   }
-  ],
   "2026-12-16": [
    {
     "symbol": "JBL",
@@ -276,6 +232,148 @@
     "epsExpected": 1.04,
     "epsReported": null,
     "revExpected": 569236780.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   }
+  ],
+  "2027-01-06": [
+   {
+    "symbol": "STZ",
+    "name": "Constellation Brands, Inc.",
+    "date": "2027-01-06",
+    "time": "2027-01-06T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q3 2027",
+    "epsExpected": 2.72,
+    "epsReported": null,
+    "revExpected": 2178466150.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "JEF",
+    "name": "Jefferies Financial Group Inc.",
+    "date": "2027-01-06",
+    "time": "2027-01-06T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q4 2026",
+    "epsExpected": 0.87,
+    "epsReported": null,
+    "revExpected": 2134616700.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "MSM",
+    "name": "MSC Industrial Direct Co., Inc.",
+    "date": "2027-01-06",
+    "time": "2027-01-06T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q1 2027",
+    "epsExpected": 1.28,
+    "epsReported": null,
+    "revExpected": 1062913120.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "CAG",
+    "name": "Conagra Brands, Inc.",
+    "date": "2027-01-06",
+    "time": "2027-01-06T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q2 2027",
+    "epsExpected": 0.34,
+    "epsReported": null,
+    "revExpected": 2923703620.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "ACI",
+    "name": "Albertsons Companies, Inc.",
+    "date": "2027-01-06",
+    "time": "2027-01-06T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q3 2026",
+    "epsExpected": 0.68,
+    "epsReported": null,
+    "revExpected": 19177773520.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "PSMT",
+    "name": "PriceSmart, Inc.",
+    "date": "2027-01-06",
+    "time": "2027-01-06T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q1 2027",
+    "epsExpected": 1.45,
+    "epsReported": null,
+    "revExpected": 1554849000.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "AIR",
+    "name": "AAR Corp.",
+    "date": "2027-01-06",
+    "time": "2027-01-06T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q2 2027",
+    "epsExpected": 1.38,
+    "epsReported": null,
+    "revExpected": 895300290.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "AZZ",
+    "name": "AZZ Inc.",
+    "date": "2027-01-06",
+    "time": "2027-01-06T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q3 2027",
+    "epsExpected": 1.88,
+    "epsReported": null,
+    "revExpected": 481262110.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "UNF",
+    "name": "UniFirst Corporation",
+    "date": "2027-01-06",
+    "time": "2027-01-06T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q1 2027",
+    "epsExpected": 2.28,
+    "epsReported": null,
+    "revExpected": 647846630.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "CALM",
+    "name": "Cal-Maine Foods, Inc.",
+    "date": "2027-01-06",
+    "time": "2027-01-06T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q2 2027",
+    "epsExpected": -1.0,
+    "epsReported": null,
+    "revExpected": 575526250.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -968,7 +1066,16 @@
   "KEN": false,
   "ABVX": false,
   "RPM": true,
-  "PENG": true
+  "PENG": true,
+  "STZ": true,
+  "JEF": true,
+  "MSM": true,
+  "ACI": true,
+  "PSMT": true,
+  "AIR": true,
+  "AZZ": true,
+  "UNF": true,
+  "CALM": true
  },
  "revenueMismatch": {
   "NDAQ": true,
@@ -1002,6 +1109,27 @@
   "GBDC": true
  },
  "saved": [
+  {
+   "symbol": "HEI",
+   "date": "2026-12-15",
+   "revExpected": 1430967560.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 1.64
+  },
+  {
+   "symbol": "NDSN",
+   "date": "2026-12-15",
+   "revExpected": 828750000.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 3.46
+  },
+  {
+   "symbol": "WOR",
+   "date": "2026-12-15",
+   "revExpected": 355985330.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.71
+  },
   {
    "symbol": "ORCL",
    "date": "2026-12-14",
