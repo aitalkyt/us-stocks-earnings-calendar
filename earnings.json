@@ -1,64 +1,6 @@
 {
- "updated": "2026-12-23T19:26:47.706014-05:00",
+ "updated": "2026-12-24T03:55:46.603412-05:00",
  "days": {
-  "2026-12-16": [
-   {
-    "symbol": "JBL",
-    "name": "Jabil Inc.",
-    "date": "2026-12-16",
-    "time": "2026-12-16T07:30:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 4.05,
-    "epsReported": 4.96,
-    "revExpected": 11013646260.0,
-    "revReported": 12546000000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "LEN",
-    "name": "Lennar Corporation",
-    "date": "2026-12-16",
-    "time": "2026-12-16T16:34:25-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 1.43,
-    "epsReported": 0.79,
-    "revExpected": 8807713350.0,
-    "revReported": 7646146000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "TTC",
-    "name": "The Toro Company",
-    "date": "2026-12-16",
-    "time": "2026-12-16T08:07:03-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 0.98,
-    "epsReported": 1.03,
-    "revExpected": 1108087670.0,
-    "revReported": 1163500000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "yahoo"
-   },
-   {
-    "symbol": "ABM",
-    "name": "ABM Industries Incorporated",
-    "date": "2026-12-16",
-    "time": "2026-12-16T06:58:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 1.25,
-    "epsReported": 1.34,
-    "revExpected": 2370691610.0,
-    "revReported": 2427900000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "yahoo"
-   }
-  ],
   "2026-12-17": [
    {
     "symbol": "MU",
@@ -390,6 +332,92 @@
     "epsExpected": -1.0,
     "epsReported": null,
     "revExpected": 575526250.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   }
+  ],
+  "2027-01-07": [
+   {
+    "symbol": "SNX",
+    "name": "TD SYNNEX Corporation",
+    "date": "2027-01-07",
+    "time": "2027-01-07T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 6.01,
+    "epsReported": null,
+    "revExpected": 22247673490.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "AYI",
+    "name": "Acuity Inc.",
+    "date": "2027-01-07",
+    "time": "2027-01-07T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q1 2027",
+    "epsExpected": 5.09,
+    "epsReported": null,
+    "revExpected": 1170883580.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "LW",
+    "name": "Lamb Weston Holdings, Inc.",
+    "date": "2027-01-07",
+    "time": "2027-01-07T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q2 2027",
+    "epsExpected": 0.87,
+    "epsReported": null,
+    "revExpected": 1643354790.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "CMC",
+    "name": "Commercial Metals Company",
+    "date": "2027-01-07",
+    "time": "2027-01-07T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q1 2027",
+    "epsExpected": 1.67,
+    "epsReported": null,
+    "revExpected": 2551114100.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "APLD",
+    "name": "Applied Digital Corporation",
+    "date": "2027-01-07",
+    "time": "2027-01-07T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q2 2027",
+    "epsExpected": -0.22,
+    "epsReported": null,
+    "revExpected": 165194460.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "NEOG",
+    "name": "Neogen Corporation",
+    "date": "2027-01-07",
+    "time": "2027-01-07T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q2 2027",
+    "epsExpected": 0.06,
+    "epsReported": null,
+    "revExpected": 223050000.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -1092,7 +1120,12 @@
   "AZZ": true,
   "UNF": true,
   "CALM": true,
-  "DRVN": true
+  "DRVN": true,
+  "SNX": true,
+  "AYI": true,
+  "CMC": true,
+  "APLD": true,
+  "NEOG": true
  },
  "revenueMismatch": {
   "NDAQ": true,
@@ -1126,6 +1159,34 @@
   "GBDC": true
  },
  "saved": [
+  {
+   "symbol": "JBL",
+   "date": "2026-12-16",
+   "revExpected": 11013646260.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 4.05
+  },
+  {
+   "symbol": "LEN",
+   "date": "2026-12-16",
+   "revExpected": 8807713350.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 1.43
+  },
+  {
+   "symbol": "TTC",
+   "date": "2026-12-16",
+   "revExpected": 1108087670.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.98
+  },
+  {
+   "symbol": "ABM",
+   "date": "2026-12-16",
+   "revExpected": 2370691610.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 1.25
+  },
   {
    "symbol": "HEI",
    "date": "2026-12-15",
