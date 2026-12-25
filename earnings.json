@@ -1,92 +1,6 @@
 {
- "updated": "2026-12-24T17:59:45.150164-05:00",
+ "updated": "2026-12-25T01:09:43.396093-05:00",
  "days": {
-  "2026-12-17": [
-   {
-    "symbol": "MU",
-    "name": "Micron Technology, Inc.",
-    "date": "2026-12-17",
-    "time": "2026-12-17T16:01:00-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 38.44,
-    "epsReported": 39.93,
-    "revExpected": 61756168190.0,
-    "revReported": 63613000000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "yahoo"
-   },
-   {
-    "symbol": "CTAS",
-    "name": "Cintas Corporation",
-    "date": "2026-12-17",
-    "time": "2026-12-17T08:30:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 1.36,
-    "epsReported": 1.41,
-    "revExpected": 3028590620.0,
-    "revReported": 3066067000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "NKE",
-    "name": "NIKE, Inc.",
-    "date": "2026-12-17",
-    "time": "2026-12-17T16:15:00-05:00",
-    "session": "amc",
-    "period": "",
-    "epsExpected": 0.37,
-    "epsReported": 0.37,
-    "revExpected": 11099301000.0,
-    "revReported": 11023000000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "GIS",
-    "name": "General Mills, Inc.",
-    "date": "2026-12-17",
-    "time": "2026-12-17T07:00:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 0.94,
-    "epsReported": 1.06,
-    "revExpected": 4710225010.0,
-    "revReported": 4659900000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "yahoo"
-   },
-   {
-    "symbol": "FDS",
-    "name": "FactSet Research Systems Inc.",
-    "date": "2026-12-17",
-    "time": "2026-12-17T07:00:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 5.0,
-    "epsReported": 5.25,
-    "revExpected": 643570990.0,
-    "revReported": 643756000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "KMX",
-    "name": "CarMax, Inc.",
-    "date": "2026-12-17",
-    "time": "2026-12-17T05:50:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 0.4,
-    "epsReported": 0.58,
-    "revExpected": 6680461940.0,
-    "revReported": 6680302000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "yahoo"
-   }
-  ],
   "2026-12-18": [
    {
     "symbol": "CCL",
@@ -421,7 +335,8 @@
     "revExpSrc": "yahoo",
     "revRepSrc": null
    }
-  ]
+  ],
+  "2027-01-08": []
  },
  "companies": {
   "PG": true,
@@ -1159,6 +1074,48 @@
  },
  "saved": [
   {
+   "symbol": "MU",
+   "date": "2026-12-17",
+   "revExpected": 61756168190.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 38.44
+  },
+  {
+   "symbol": "CTAS",
+   "date": "2026-12-17",
+   "revExpected": 3028590620.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 1.36
+  },
+  {
+   "symbol": "NKE",
+   "date": "2026-12-17",
+   "revExpected": 11099301000.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.37
+  },
+  {
+   "symbol": "GIS",
+   "date": "2026-12-17",
+   "revExpected": 4710225010.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.94
+  },
+  {
+   "symbol": "FDS",
+   "date": "2026-12-17",
+   "revExpected": 643570990.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 5.0
+  },
+  {
+   "symbol": "KMX",
+   "date": "2026-12-17",
+   "revExpected": 6680461940.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.4
+  },
+  {
    "symbol": "DRVN",
    "date": "2026-12-24",
    "revExpected": 516727380.0,
@@ -1220,13 +1177,6 @@
    "revExpected": 355985330.0,
    "revExpSrc": "yahoo",
    "epsExpected": 0.71
-  },
-  {
-   "symbol": "ORCL",
-   "date": "2026-12-14",
-   "revExpected": 21325430780.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.89
   },
   {
    "symbol": "LW",
