@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-25T19:05:38.085496-05:00",
+ "updated": "2026-12-26T00:59:17.071607-05:00",
  "days": {
-  "2026-12-18": [
-   {
-    "symbol": "CCL",
-    "name": "Carnival Corporation Ltd.",
-    "date": "2026-12-18",
-    "time": "2026-12-18T09:15:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 0.22,
-    "epsReported": 0.24,
-    "revExpected": 6475505250.0,
-    "revReported": 6463000000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   },
-   {
-    "symbol": "DRI",
-    "name": "Darden Restaurants, Inc.",
-    "date": "2026-12-18",
-    "time": "2026-12-18T07:00:00-05:00",
-    "session": "bmo",
-    "period": "",
-    "epsExpected": 2.25,
-    "epsReported": 2.21,
-    "revExpected": 3273306910.0,
-    "revReported": 3287300000.0,
-    "revExpSrc": "yahoo",
-    "revRepSrc": "finnhub"
-   }
-  ],
   "2026-12-22": [
    {
     "symbol": "PAYX",
@@ -1073,6 +1043,20 @@
  },
  "saved": [
   {
+   "symbol": "CCL",
+   "date": "2026-12-18",
+   "revExpected": 6475505250.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.22
+  },
+  {
+   "symbol": "DRI",
+   "date": "2026-12-18",
+   "revExpected": 3273306910.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 2.25
+  },
+  {
    "symbol": "MU",
    "date": "2026-12-17",
    "revExpected": 61756168190.0,
@@ -1157,27 +1141,6 @@
    "epsExpected": 1.25
   },
   {
-   "symbol": "HEI",
-   "date": "2026-12-15",
-   "revExpected": 1430967560.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.64
-  },
-  {
-   "symbol": "NDSN",
-   "date": "2026-12-15",
-   "revExpected": 828750000.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 3.46
-  },
-  {
-   "symbol": "WOR",
-   "date": "2026-12-15",
-   "revExpected": 355985330.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.71
-  },
-  {
    "symbol": "LW",
    "date": "2026-12-17",
    "revExpected": 1642032570.0,
@@ -1211,13 +1174,6 @@
    "revExpected": 2922833920.0,
    "revExpSrc": "yahoo",
    "epsExpected": 0.34
-  },
-  {
-   "symbol": "LEN",
-   "date": "2026-12-15",
-   "revExpected": 8807713350.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.44
   },
   {
    "symbol": "EPAC",
