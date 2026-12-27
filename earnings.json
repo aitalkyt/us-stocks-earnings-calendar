@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:43:07.440928-05:00",
+ "updated": "2026-12-27T00:51:48.273811-05:00",
  "days": {
   "2026-12-22": [
    {
@@ -1113,34 +1113,6 @@
    "epsExpected": 0.28
   },
   {
-   "symbol": "JBL",
-   "date": "2026-12-16",
-   "revExpected": 11013646260.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 4.05
-  },
-  {
-   "symbol": "LEN",
-   "date": "2026-12-16",
-   "revExpected": 8807713350.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.43
-  },
-  {
-   "symbol": "TTC",
-   "date": "2026-12-16",
-   "revExpected": 1108087670.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.98
-  },
-  {
-   "symbol": "ABM",
-   "date": "2026-12-16",
-   "revExpected": 2370691610.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.25
-  },
-  {
    "symbol": "LW",
    "date": "2026-12-17",
    "revExpected": 1642032570.0,
@@ -1162,23 +1134,9 @@
    "epsExpected": 1.27
   },
   {
-   "symbol": "WS",
-   "date": "2026-12-16",
-   "revExpected": 2821300000.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.84
-  },
-  {
    "symbol": "CAG",
    "date": "2026-12-18",
    "revExpected": 2922833920.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.34
-  },
-  {
-   "symbol": "EPAC",
-   "date": "2026-12-16",
-   "revExpected": 166866670.0,
    "revExpSrc": "yahoo",
    "epsExpected": 0.34
   }
