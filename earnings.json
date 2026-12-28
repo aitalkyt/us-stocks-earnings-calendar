@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:58:29.777489-05:00",
+ "updated": "2026-12-28T01:44:54.882441-05:00",
  "days": {
   "2026-12-22": [
    {
@@ -305,7 +305,23 @@
     "revRepSrc": null
    }
   ],
-  "2027-01-08": []
+  "2027-01-08": [],
+  "2027-01-11": [
+   {
+    "symbol": "WDFC",
+    "name": "WD-40 Company",
+    "date": "2027-01-11",
+    "time": "2027-01-11T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q1 2027",
+    "epsExpected": 1.34,
+    "epsReported": null,
+    "revExpected": 167200000.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   }
+  ]
  },
  "companies": {
   "PG": true,
@@ -1008,7 +1024,8 @@
   "AYI": true,
   "CMC": true,
   "APLD": true,
-  "NEOG": true
+  "NEOG": true,
+  "WDFC": true
  },
  "revenueMismatch": {
   "NDAQ": true,
@@ -1057,48 +1074,6 @@
    "epsExpected": 2.25
   },
   {
-   "symbol": "MU",
-   "date": "2026-12-17",
-   "revExpected": 61756168190.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 38.44
-  },
-  {
-   "symbol": "CTAS",
-   "date": "2026-12-17",
-   "revExpected": 3028590620.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.36
-  },
-  {
-   "symbol": "NKE",
-   "date": "2026-12-17",
-   "revExpected": 11099301000.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.37
-  },
-  {
-   "symbol": "GIS",
-   "date": "2026-12-17",
-   "revExpected": 4710225010.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.94
-  },
-  {
-   "symbol": "FDS",
-   "date": "2026-12-17",
-   "revExpected": 643570990.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 5.0
-  },
-  {
-   "symbol": "KMX",
-   "date": "2026-12-17",
-   "revExpected": 6680461940.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.4
-  },
-  {
    "symbol": "DRVN",
    "date": "2026-12-24",
    "revExpected": 516727380.0,
@@ -1111,20 +1086,6 @@
    "revExpected": 516727380.0,
    "revExpSrc": "yahoo",
    "epsExpected": 0.28
-  },
-  {
-   "symbol": "LW",
-   "date": "2026-12-17",
-   "revExpected": 1642032570.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 0.87
-  },
-  {
-   "symbol": "KBH",
-   "date": "2026-12-17",
-   "revExpected": 1560907930.0,
-   "revExpSrc": "yahoo",
-   "epsExpected": 1.21
   },
   {
    "symbol": "PAYX",
