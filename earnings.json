@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:56:50.898992-05:00",
+ "updated": "2026-12-30T18:39:28.981931-05:00",
  "days": {
   "2027-01-05": [
    {
@@ -67,7 +67,7 @@
     "time": "2027-01-06T08:30:00-05:00",
     "session": "bmo",
     "period": "Q1 2027",
-    "epsExpected": 1.28,
+    "epsExpected": 1.27,
     "epsReported": null,
     "revExpected": 1062913120.0,
     "revReported": null,
@@ -270,7 +270,7 @@
     "time": "2027-01-12T08:30:00-05:00",
     "session": "bmo",
     "period": "Q4 2026",
-    "epsExpected": 1.39,
+    "epsExpected": 1.38,
     "epsReported": null,
     "revExpected": 19607743800.0,
     "revReported": null,
