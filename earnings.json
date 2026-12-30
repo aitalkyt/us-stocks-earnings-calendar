@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:15:25.624431-05:00",
+ "updated": "2026-12-29T21:44:32.775874-05:00",
  "days": {
   "2026-12-22": [
    {
@@ -114,20 +114,6 @@
     "epsExpected": 0.34,
     "epsReported": null,
     "revExpected": 2923703620.0,
-    "revReported": null,
-    "revExpSrc": "yahoo",
-    "revRepSrc": null
-   },
-   {
-    "symbol": "ACI",
-    "name": "Albertsons Companies, Inc.",
-    "date": "2027-01-06",
-    "time": "2027-01-06T08:30:00-05:00",
-    "session": "bmo",
-    "period": "Q3 2026",
-    "epsExpected": 0.68,
-    "epsReported": null,
-    "revExpected": 19177773520.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -331,6 +317,20 @@
     "epsExpected": 0.21,
     "epsReported": null,
     "revExpected": 72300000.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "ACI",
+    "name": "Albertsons Companies, Inc.",
+    "date": "2027-01-12",
+    "time": "2027-01-12T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q3 2026",
+    "epsExpected": 0.68,
+    "epsReported": null,
+    "revExpected": 19177773520.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -1074,6 +1074,13 @@
   "GBDC": true
  },
  "saved": [
+  {
+   "symbol": "ACI",
+   "date": "2027-01-06",
+   "revExpected": 19177773520.0,
+   "revExpSrc": "yahoo",
+   "epsExpected": 0.68
+  },
   {
    "symbol": "DRVN",
    "date": "2026-12-28",
