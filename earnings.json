@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:05:25.908740-05:00",
+ "updated": "2026-12-31T04:30:26.607066-05:00",
  "days": {
   "2027-01-05": [
    {
@@ -270,7 +270,7 @@
     "time": "2027-01-12T08:30:00-05:00",
     "session": "bmo",
     "period": "Q4 2026",
-    "epsExpected": 1.38,
+    "epsExpected": 1.37,
     "epsReported": null,
     "revExpected": 19607743800.0,
     "revReported": null,
@@ -317,6 +317,78 @@
     "epsExpected": 1.35,
     "epsReported": null,
     "revExpected": 943649900.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   }
+  ],
+  "2027-01-14": [
+   {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "date": "2027-01-14",
+    "time": "2027-01-14T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 5.81,
+    "epsReported": null,
+    "revExpected": 50963147590.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "MS",
+    "name": "Morgan Stanley",
+    "date": "2027-01-14",
+    "time": "2027-01-14T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 2.83,
+    "epsReported": null,
+    "revExpected": 20027404600.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "WFC",
+    "name": "Wells Fargo & Company",
+    "date": "2027-01-14",
+    "time": "2027-01-14T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 1.85,
+    "epsReported": null,
+    "revExpected": 22342714290.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "C",
+    "name": "Citigroup Inc.",
+    "date": "2027-01-14",
+    "time": "2027-01-14T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 2.23,
+    "epsReported": null,
+    "revExpected": 22611572020.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "BLK",
+    "name": "BlackRock, Inc.",
+    "date": "2027-01-14",
+    "time": "2027-01-14T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 15.28,
+    "epsReported": null,
+    "revExpected": 7918348570.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -1027,7 +1099,13 @@
   "NEOG": true,
   "WDFC": true,
   "DAL": true,
-  "FUL": true
+  "FUL": true,
+  "TSM": false,
+  "JPM": true,
+  "MS": true,
+  "WFC": true,
+  "C": true,
+  "BLK": true
  },
  "revenueMismatch": {
   "NDAQ": true,
