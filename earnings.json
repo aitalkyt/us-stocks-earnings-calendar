@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:40:13.305763-05:00",
+ "updated": "2027-01-01T02:00:49.122570-05:00",
  "days": {
   "2027-01-05": [
    {
@@ -389,6 +389,120 @@
     "epsExpected": 15.28,
     "epsReported": null,
     "revExpected": 7918348570.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   }
+  ],
+  "2027-01-15": [
+   {
+    "symbol": "BAC",
+    "name": "Bank of America Corporation",
+    "date": "2027-01-15",
+    "time": "2027-01-15T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 1.08,
+    "epsReported": null,
+    "revExpected": 30088961020.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "UNH",
+    "name": "UnitedHealth Group Incorporated",
+    "date": "2027-01-15",
+    "time": "2027-01-15T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 2.4,
+    "epsReported": null,
+    "revExpected": 112947911150.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "BNY",
+    "name": "The Bank of New York Mellon Corporation",
+    "date": "2027-01-15",
+    "time": "2027-01-15T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 2.35,
+    "epsReported": null,
+    "revExpected": 5748103890.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "USB",
+    "name": "U.S. Bancorp",
+    "date": "2027-01-15",
+    "time": "2027-01-15T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 1.41,
+    "epsReported": null,
+    "revExpected": 8062990320.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "PNC",
+    "name": "The PNC Financial Services Group, Inc.",
+    "date": "2027-01-15",
+    "time": "2027-01-15T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 5.02,
+    "epsReported": null,
+    "revExpected": 6836000000.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "STT",
+    "name": "State Street Corporation",
+    "date": "2027-01-15",
+    "time": "2027-01-15T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 3.61,
+    "epsReported": null,
+    "revExpected": 4066387220.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "CFG",
+    "name": "Citizens Financial Group, Inc.",
+    "date": "2027-01-15",
+    "time": "2027-01-15T08:30:00-05:00",
+    "session": "bmo",
+    "period": "Q4 2026",
+    "epsExpected": 1.48,
+    "epsReported": null,
+    "revExpected": 2392384420.0,
+    "revReported": null,
+    "revExpSrc": "yahoo",
+    "revRepSrc": null
+   },
+   {
+    "symbol": "BOKF",
+    "name": "BOK Financial Corporation",
+    "date": "2027-01-15",
+    "time": "2027-01-15T16:00:00-05:00",
+    "session": "amc",
+    "period": "Q4 2026",
+    "epsExpected": 2.6,
+    "epsReported": null,
+    "revExpected": 576665340.0,
     "revReported": null,
     "revExpSrc": "yahoo",
     "revRepSrc": null
@@ -1105,7 +1219,16 @@
   "MS": true,
   "WFC": true,
   "C": true,
-  "BLK": true
+  "BLK": true,
+  "BAC": true,
+  "UNH": true,
+  "BNY": true,
+  "USB": true,
+  "PNC": true,
+  "STT": true,
+  "CFG": true,
+  "WIT": false,
+  "BOKF": true
  },
  "revenueMismatch": {
   "NDAQ": true,
